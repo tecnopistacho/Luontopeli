@@ -78,9 +78,10 @@ com.example.luontopeli/
 - `READ_MEDIA_IMAGES` – kuvien lukeminen (Android 13+)
 
 
-### Video Esittely
+### 🎥 Videoesittely
 
-[![Katso video]([https://youtu.be/T-D1KVIuvjA](https://youtube.com/shorts/U5llwqS-HMc)
+[![Katso video](https://img.youtube.com/vi/U5llwqS-HMc/0.jpg)](https://www.youtube.com/watch?v=U5llwqS-HMc)
+
 
 ---
 
@@ -162,9 +163,8 @@ com.example.luontopeli/
 - `READ_MEDIA_IMAGES` – reading images (Android 13+)
 
 
-### Video Presentation
+### 🎥 Video Presentation
 
-[![Watch the video]([https://youtu.be/T-D1KVIuvjA](https://youtube.com/shorts/U5llwqS-HMc)
-
+[![Katso video](https://img.youtube.com/vi/U5llwqS-HMc/0.jpg)](https://www.youtube.com/watch?v=U5llwqS-HMc)
 
 
