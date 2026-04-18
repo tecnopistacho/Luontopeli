@@ -77,6 +77,11 @@ com.example.luontopeli/
 - `INTERNET` – karttatiilien lataus ja Firebase-synkronointi
 - `READ_MEDIA_IMAGES` – kuvien lukeminen (Android 13+)
 
+
+### Video Esittely
+
+[![Katso video]([https://youtu.be/T-D1KVIuvjA](https://youtube.com/shorts/U5llwqS-HMc)
+
 ---
 
 ## English
@@ -155,3 +160,11 @@ com.example.luontopeli/
 - `ACTIVITY_RECOGNITION` – step counter (Android 10+)
 - `INTERNET` – map tile loading and Firebase sync
 - `READ_MEDIA_IMAGES` – reading images (Android 13+)
+
+
+### Video Presentation
+
+[![Watch the video]([https://youtu.be/T-D1KVIuvjA](https://youtube.com/shorts/U5llwqS-HMc)
+
+
+
